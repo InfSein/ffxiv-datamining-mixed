@@ -16,3 +16,12 @@ int32,str,str
 7,"TEXT_CTSETCVOYAGERMOOGLE_00566_MOGGUIDEBOOK_00003","希少トームストーンをいっぱい手に入れたら、
 モグのところまで、持ってきてほしいクポ～。
 とっておきのアイテムと、交換してあげるクポよ！"
+8,"TEXT_CTSETCVOYAGERMOOGLE_00566_VOYAGERMOOGLE_000_001","「天文に至る路 Part1」第6週の、
+<If(Equal(IntegerParameter(1),1))>ウィークリープチモグチャレンジ<Else/><If(Equal(IntegerParameter(1),2))>ウィークリーコンテンツ<Else/><If(Equal(IntegerParameter(1),3))>ウィークリープチモグチャレンジとウィークリーコンテンツ<Else/></If></If></If>を、
+コンプリートにしたから、モグモグガイドブックを確認してクポ！"
+9,"TEXT_CTSETCVOYAGERMOOGLE_00566_SYSTEM_000_002","「モグモグ★コレクション ～天文に至る路 Part1～」の、
+モグモグガイドブック掲載の一部コンテンツの達成期限と、
+イベント終了日時が、異なる状態となっておりました。"
+10,"TEXT_CTSETCVOYAGERMOOGLE_00566_SYSTEM_000_003","対象のコンテンツに、イベント終了日時までに、
+チャレンジすることができなかったプレイヤーの方々へ、
+目標をコンプリートとする補填をさせていただきます。"
