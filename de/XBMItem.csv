@@ -142,7 +142,7 @@ Dauer: 120 Sekunden","Kann Windschaden absorbieren und beim Blocken mit dem Schi
 48,1,243048,154,"Windmaske",3,"Windmasken",1,0,1,1,0,"Windmaske","Magische Verwundbarkeit - 10<Indent/>%
 Erhöht die Heilwirkung eigener Kommandos und Bändigerutensilien um 15<Indent/>%.
 Gewährt dir beim Ausweichen von Attacken <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Zweischneidig<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.
-Wirkung: Verursacht Schaden über Zeit aber erhöht im Gegenzug den ausgeteilten Schaden um 30<Indent/>%.
+Wirkung: Verursacht Schaden über Zeit, aber erhöht im Gegenzug den ausgeteilten Schaden um 30<Indent/>%.
 Dauer: 21 Sekunden","Verringert erlittenen magischen Schaden. Gewährt beim Ausweichen Zweischneidig."
 49,1,243049,264,"Windrüstung",3,"Windrüstungen",1,0,1,1,0,"Windrüstung","Erlittener Schaden - 15<Indent/>%
 Ausgeteilter magischer Schaden + 20<Indent/>%
@@ -154,7 +154,7 @@ Maximal-LP + 15<Indent/>%","Verringert erlittenen Schaden. Erhöht die Maximal-L
 52,1,243052,113,"Paar[p] Mithril-Handschuhe",4,"Paar[p] Mithril-Handschuhe",1,0,1,2,0,"Mithril-Handschuhe","Erlittener Schaden - 5<Indent/>%
 Ausgeteilter physischer Schaden + 5<Indent/>%
 Maximal-LP + 5<Indent/>%","Verringern erlittenen Schaden. Erhöhen ausgeteilten physischen Schaden und die Maximal-LP."
-53,1,243053,85,"Paar[p] Mithril-Ellbogenschützer",4,"Paar[p] Mithril-Ellbogenschützer",1,0,1,2,0,"Mithril-Ellbogenschützer","Erlittener Schaden - 10<Indent/>%
+53,1,243053,85,"Paar[p] Mithril-Sollerets",4,"Paar[p] Mithril-Sollerets",1,0,1,2,0,"Mithril-Sollerets","Erlittener Schaden - 10<Indent/>%
 Maximal-LP + 5<Indent/>%","Verringern erlittenen Schaden. Erhöhen das Maximal-LP."
 54,1,243054,126,"Bestienmaske",3,"Bestienmasken",1,0,1,1,0,"Bestienmaske","Physische Verwundbarkeit - 10<Indent/>%
 Kritische Trefferrate + 15<Indent/>%","Verringert erlittenen physischen Schaden. Erhöht die kritische Trefferrate."
@@ -350,7 +350,7 @@ Dauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Wendigkeit<U
 Wirkung: Erhöht die Maximal-LP um 20<Indent/>%.
 Dauer: Bis Kampfende
 ※ Nur in Kämpfen einsetzbar.",""
-113,2,243173,140,"ungezähmte Bestien-Ausdauermittel[p]",4,"ungezähmte Bestien-Ausdauermittel[p]",2,0,1,2,0,"Ungezähmte Bestien-Ausdauermittel","Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ausdauer<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verursacht im Gegenzug aber <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Giftpollen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.
+113,2,243173,140,"ungezähmte Bestien-Ausdauermittel[p]",4,"ungezähmte Bestien-Ausdauermittel[p]",2,0,1,2,0,"Ungezähmte Bestien-Ausdauermittel","Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ausdauer<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, verursacht im Gegenzug aber <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Giftpollen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.
 Wirkung: Erhöht die Maximal-LP um 30<Indent/>%.
 Dauer von Giftpollen: 180 Sekunden
 Dauer von Ausdauer: Bis Kampfende
@@ -467,7 +467,7 @@ Zusatzeffekt bei <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trank
 ※ Nur in Kämpfen einsetzbar.",""
 138,2,243198,315,"Handvoll[p] Sand der Zeit",3,"Handvoll[p] Sand der Zeit",1,0,1,1,0,"Sand der Zeit","Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Sand der Zeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.
 Wirkung: Dreht bei einer Niederlage die Zeit bis zum Kampfbeginn zurück.
-※ Nur in Kämpfen einsetzbar.",""
+※ Nicht in Kämpfen einsetzbar.",""
 139,2,243199,72,"Handvoll[p] Sternensturm",3,"Handvoll[p] Sternensturm",1,0,1,1,0,"Sternensturm","Lässt einen <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Sternensturm<UIGlow>01</UIGlow><UIForeground>01</UIForeground> niederregnen, der dem Ziel und allen Gegnern im Umkreis von 18y magischen Feuerschaden erteilt.
 Attacke-Wert: 3.000
 Zusatzeffekt: Gewährt dir pro getroffenem Gegner 50 TP und verringert die Feuerresistenz des Ziels um 20<Indent/>%.

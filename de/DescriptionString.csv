@@ -586,9 +586,14 @@ In der Unterkunft einer Freien Ge<SoftHyphen/>sell<SoftHyphen/>schaft stehen all
 
 ・ Voraus<SoftHyphen/>setzungen für die Aufgabe eines privaten Zimmers
 
-Verlässt ein Mitglied die Freie Ge<SoftHyphen/>sell<SoftHyphen/>schaft, wird das entsprechende Zimmer automatisch geräumt. Wird solch eine Räumung vollstreckt, kann beim Unterkunftsbeamten innerhalb der nächsten 35 Tage (Erdenzeit) ein Teil des Grundstückspreises und des Mobiliars reklamiert werden.
+Wird das private Zimmer nicht mehr benötigt, kann es „Unterkünfte“ (Hauptmenü → Soziales) aufgegeben werden.
 
+・ Voraus<SoftHyphen/>setzungen für die Räumung eines privaten Zimmers
+
+Wird ein Mitglied aus der Freien Ge<SoftHyphen/>sell<SoftHyphen/>schaft ausgeschlossen, wird das entsprechende Zimmer automatisch geräumt.br>
 ・ Wiederverwendbares und Reklamierbares
+
+Egal, wie das Zimmer aufgegeben wurde, kann beim Unterkunftsbeamten innerhalb der nächsten 35 Tage (Erdenzeit) ein Teil des Grundstückspreises und des Mobiliars reklamiert werden.
 
 - Ein Teil des Zimmer- und Gartenmobiliars
 
@@ -3159,7 +3164,7 @@ Spieler, welche sich für die nächste Runde qualifiziert haben, erhalten den St
 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>■Man ist ausgeschieden■<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
 Spieler, welche ausgeschieden sind, können bis zum Ende der letzten Runde den Wettkampf als Zuschauer verfolgen. Über das inhaltsspezifische HUD haben ausgeschiedene Spieler ebenfalls jederzeit die Möglichkeit, den Inhalt zu verlassen."
 1000,"Gewinne"
-1001,"<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>■Manderville Gold Saucer-Ruhm■<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+1001,"<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>■Manderville Goldsaucer-Ruhm■<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
 Durch Teilnahme an Stolperville kann „Manderville Gold Saucer-Ruhm (MGR)“ erhalten werden. Je mehr Runden man übersteht, umso mehr MGR kann erhalten werden.
 
 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>■Gegenstands-Tausch■<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
