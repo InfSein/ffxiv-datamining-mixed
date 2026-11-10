@@ -2102,7 +2102,10 @@ like rroneek calves!
 trouble they can cause.
    - Uaauashe","The Reviled","Increases caster ATK by 10 and DEF by 5 for every 5% of HP lost.
 <UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Duration:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 6s",25,65,1,False,False,True,False,False,3
-560,"","","","","",0,0,0,False,False,False,False,False,0
+560,"Summon your dreambringer minion. A tapir in sheep's clothing─which is to say it is perfectly harmless.","Formerly in the care of Mugen of the Far Eastern delegation, this tapir young possesses the ability to transfer dreams from one person to another─a power it used to grant Heavensturn attendees wonderful visions in their slumber. Seeking to continue its good work, it has chosen to leave its siblings and follow you.","I was hoping that we might assist
+you in finding a dream of your own!
+   - Dreamingway","First Dream","Reduces DEF of all enemies within range by 50%.
+<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Duration:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 15s",80,55,2,False,False,False,True,False,4
 561,"Summon your micro crow minion. Clever and loyal─what more could one ask for?","This crow found at a laboratory within the Meso Terminal was formerly an experimental subject. After researchers vanished from the facility, it managed to survive thanks to its cage's emergency power supply and automatic feeding system. Possessed of great intelligence and a strong sense of duty, it has decided to follow its liberator.","This would solve all our
 problems in one fell swoop!
    - Benathaire","Swoop","Knocks back all enemies within range.",55,55,2,False,True,False,False,False,9
